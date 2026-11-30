@@ -1,3 +1,7 @@
+# CaRDO 1.1.1 [December 2026]
+
+* Fixed a crash that occurred when cancer types contained hyphens or other special characters.
+
 # CaRDO 1.1.0 [November 2026]
 
 * First major version update.
