@@ -1311,6 +1311,7 @@ create_dashboard <- function() {
       )
 
       # removeNotification(id_inc)
+      data <- fix_encoding(data)
       return(data)
 
     })
@@ -1340,6 +1341,7 @@ create_dashboard <- function() {
       )
 
       # removeNotification(id_mrt)
+      data <- fix_encoding(data)
       return(data)
 
     })
@@ -1369,6 +1371,7 @@ create_dashboard <- function() {
       )
 
       # removeNotification(id_pop)
+      data <- fix_encoding(data)
       return(data)
 
     })
